@@ -21,5 +21,14 @@ namespace EgonsoftHU.Extensions.DependencyInjection.Internal
 
         [LoggerMessage(5, LogLevel.Debug, "Assembly not found, loading from location: [{AssemblyLocation}]", SkipEnabledCheck = false)]
         internal static partial void LoadAssembly(ILogger logger, string assemblyLocation);
+
+        [LoggerMessage(10, LogLevel.Debug, "Added file globbing matcher include pattern: [{Pattern}]", SkipEnabledCheck = false)]
+        internal static partial void AddMatcherPattern(ILogger logger, string pattern);
+
+        [LoggerMessage(11, LogLevel.Debug, "Added search pattern: [{Pattern}]", SkipEnabledCheck = false)]
+        internal static partial void AddSearchPattern(ILogger logger, string pattern);
+
+        [LoggerMessage(12, LogLevel.Debug, "Added assembly file predicate.")]
+        internal static partial void AddAssemblyFilePredicate(ILogger logger);
     }
 }
