@@ -9,12 +9,11 @@ using System.Linq;
 using System.Reflection;
 
 using EgonsoftHU.Extensions.Bcl;
-using EgonsoftHU.Extensions.DependencyInjection.Internal;
 
 using Microsoft.Extensions.Logging;
 using Microsoft.Extensions.Logging.Abstractions;
 
-namespace EgonsoftHU.Extensions.DependencyInjection
+namespace EgonsoftHU.Extensions.DependencyInjection.Internal
 {
     internal sealed partial class DefaultAssemblyRegistry : IAssemblyRegistry
     {
@@ -74,6 +73,7 @@ namespace EgonsoftHU.Extensions.DependencyInjection
             relevantAssemblyLocationsByFileName =
                 AssemblyFinder
                     .Instance
+                    .WithLogging(options.LoggerFactory)
                     .FindAssemblies(options)
                     .GroupBy(path => Path.GetFileName(path))
                     .ToDictionary(
