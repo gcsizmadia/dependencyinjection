@@ -6,8 +6,8 @@
     <IsPackable>true</IsPackable>
     <PackageId>EgonsoftHU.Extensions.DependencyInjection.Abstractions</PackageId>
     <VersionPrefix>10.0.0</VersionPrefix>
-    <VersionSuffix>$([System.String]::Format('prerelease-{0:000}-{1:0000}', $([System.DateTime]::Now.DayOfYear), $([System.Math]::Floor($([System.DateTime]::Now.TimeOfDay.TotalMinutes)))))</VersionSuffix>
     <!--
+    <VersionSuffix>$([System.String]::Format('prerelease-{0:000}-{1:0000}', $([System.DateTime]::Now.DayOfYear), $([System.Math]::Floor($([System.DateTime]::Now.TimeOfDay.TotalMinutes)))))</VersionSuffix>
     -->
     <!--<Authors></Authors>-->
     <!--<Owners></Owners>-->
