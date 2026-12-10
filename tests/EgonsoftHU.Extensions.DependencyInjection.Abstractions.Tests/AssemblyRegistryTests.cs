@@ -38,7 +38,7 @@ namespace EgonsoftHU.Extensions.DependencyInjection.UnitTests
         public void WhenNotInitializedThenEmptyAssemblyRegistry()
         {
             // Arrange
-            string expectedTypeFullName = "EgonsoftHU.Extensions.DependencyInjection.AssemblyRegistry+EmptyAssemblyRegistry";
+            string expectedTypeFullName = "EgonsoftHU.Extensions.DependencyInjection.Internal.EmptyAssemblyRegistry";
             IAssemblyRegistry assemblyRegistry = AssemblyRegistry.Current;
 
             // Act
